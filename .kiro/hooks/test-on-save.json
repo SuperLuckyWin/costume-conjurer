@@ -1,0 +1,1 @@
+{"actions":[{"command":"node --test tests/","type":"runCommand","workingDirectory":"."}],"description":"Run generator unit tests whenever a JS file changes.","enabled":true,"event":{"filePattern":"**/*.js","type":"fileSaved"},"name":"test-on-save"}
