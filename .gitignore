@@ -1,0 +1,6 @@
+*.log
+.DS_Store
+node_modules/
+check-frame.png
+caption.txt
+concat.txt

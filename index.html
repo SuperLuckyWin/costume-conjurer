@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costume Conjurer 🎃 — Your Halloween Costume, Conjured in Seconds</title>
+<meta name="description" content="Pick a vibe, a budget and an effort level — Costume Conjurer brews you a complete, makeable Halloween costume plan. Free, no sign-up, no AI hype.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ghosts" aria-hidden="true"><span>👻</span><span>👻</span><span>👻</span></div>
+
+<header class="hero">
+  <div class="pumpkin" aria-hidden="true">🎃</div>
+  <h1>Costume Conjurer</h1>
+  <p class="tagline">Tell us the vibe. We summon the costume.<br>
+  A complete, makeable Halloween plan in one click — pieces, cost, DIY steps, makeup.</p>
+  <p class="badges"><span>🎃 24 original costumes</span><span>💸 from $0</span><span>🔗 shareable seed links</span><span>🖼️ save as image</span></p>
+</header>
+
+<main>
+  <section class="panel" id="controls" aria-label="Costume settings">
+    <h2>🕯️ Brew your costume</h2>
+
+    <fieldset>
+      <legend>Vibe</legend>
+      <div class="choices" id="vibeChoices">
+        <label><input type="radio" name="vibe" value="spooky" checked><span>😱 Spooky</span></label>
+        <label><input type="radio" name="vibe" value="cute"><span>🥰 Cute</span></label>
+        <label><input type="radio" name="vibe" value="funny"><span>🤣 Funny</span></label>
+        <label><input type="radio" name="vibe" value="elegant"><span>🌙 Elegant</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Party size</legend>
+      <div class="choices" id="partyChoices">
+        <label><input type="radio" name="party" value="solo" checked><span>🧍 Solo</span></label>
+        <label><input type="radio" name="party" value="duo"><span>👯 Duo</span></label>
+        <label><input type="radio" name="party" value="group"><span>👥 Group</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Budget</legend>
+      <div class="choices" id="budgetChoices">
+        <label><input type="radio" name="budget" value="free"><span>🆓 $0 DIY</span></label>
+        <label><input type="radio" name="budget" value="low"><span>💵 Under $25</span></label>
+        <label><input type="radio" name="budget" value="mid" checked><span>💰 Under $75</span></label>
+        <label><input type="radio" name="budget" value="sky"><span>👑 Sky's the limit</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Effort</legend>
+      <div class="choices" id="effortChoices">
+        <label><input type="radio" name="effort" value="quick"><span>⚡ Quick (30 min)</span></label>
+        <label><input type="radio" name="effort" value="evening" checked><span>🌆 One evening</span></label>
+        <label><input type="radio" name="effort" value="epic"><span>🏰 Weekend epic</span></label>
+      </div>
+    </fieldset>
+
+    <label class="twist"><input type="checkbox" id="twistToggle"> <span>😈 Add a cursed twist <small>(makes it weirder)</small></span></label>
+
+    <div class="actions">
+      <button id="conjureBtn" class="primary">✨ Conjure my costume</button>
+      <button id="surpriseBtn">🎲 Surprise me</button>
+      <button id="ambienceBtn" aria-pressed="false">🔇 Spooky ambience</button>
+    </div>
+  </section>
+
+  <section class="panel result" id="result" aria-live="polite">
+    <div id="emptyState">
+      <p class="big-ghost">👻</p>
+      <p>Your costume is still in the void.<br>Press <strong>Conjure my costume</strong> to summon it.</p>
+    </div>
+    <article id="planCard" hidden>
+      <p class="eyebrow" id="planVibe"></p>
+      <h2 id="planName"></h2>
+      <p class="plan-tagline" id="planTagline"></p>
+      <div class="meta">
+        <span id="planCost"></span>
+        <span id="planDifficulty"></span>
+        <span id="planSeed"></span>
+      </div>
+      <div class="palette" id="planPalette" aria-label="Colour palette"></div>
+      <h3>🧺 Pieces</h3>
+      <ul id="planPieces"></ul>
+      <h3>🛠️ DIY steps</h3>
+      <ol id="planSteps"></ol>
+      <h3>💄 Makeup</h3>
+      <p id="planMakeup"></p>
+      <p id="planCompanion" class="companion" hidden></p>
+      <p id="planTwist" class="twist-banner" hidden></p>
+      <div class="actions">
+        <button id="savePngBtn" class="primary">🖼️ Save as image</button>
+        <button id="copyBtn">📋 Copy plan text</button>
+        <button id="shareBtn">🔗 Copy share link</button>
+      </div>
+      <p class="status" id="copyStatus" role="status"></p>
+    </article>
+  </section>
+
+  <section class="panel gallery">
+    <h2>🎃 Hall of Fame — one-tap classics</h2>
+    <p class="hint">Not sure? Start from a proven haunt.</p>
+    <div class="preset-grid" id="presetGrid"></div>
+  </section>
+
+  <section class="panel about">
+    <h2>🕸️ How it works</h2>
+    <p>Costume Conjurer is a <strong>deterministic generator</strong>, not an AI chatbot:
+    every costume comes from 24 hand-written original archetypes, picked by a
+    seeded random generator. The same link always conjures the same costume —
+    share it and your friends get the exact same plan. Everything runs in your
+    browser: no account, no tracking, no server, no cost.</p>
+    <p>Built with <strong>Kiro CLI</strong> (spec-driven: requirements → design →
+    tasks in <code>.kiro/specs/</code>) for <strong>Kiroween 2026</strong> —
+    Costume Contest category.</p>
+  </section>
+</main>
+
+<footer>
+  <p>🎃 Costume Conjurer · Kiroween 2026 · MIT licensed · Made with Kiro CLI · No ghosts were harmed.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="generator.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
