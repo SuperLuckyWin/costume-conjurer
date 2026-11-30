@@ -1,0 +1,37 @@
+# Tasks — Costume Conjurer
+
+- [x] 1. Scaffold project and Kiro spec (requirements / design / tasks)
+  - Create `.kiro/specs/costume-conjurer/` with this spec set
+  - Add `.kiro/steering/` product, tech and structure docs
+  - _Requirements: 6_
+ - [x] 2. Implement generator core (`generator.js` + `data.js`)
+  - Seeded RNG, archetype tables (≥6 per vibe), twist table, presets
+  - Budget/effort filtering, cost estimation, hash encode/decode
+  - _Requirements: 1, 2_
+ - [x] 3. Unit-test the generator (`tests/generator.test.js`)
+  - Determinism, budget rule, data integrity, hash round-trip
+  - Run `node --test tests/` — must be green
+  - _Requirements: 1, 2, 6_
+ - [x] 4. Build the UI (`index.html`, `styles.css`, `app.js`)
+  - Controls panel, result card, preset gallery, responsive layout
+  - PNG card export via canvas; copy-as-text
+  - _Requirements: 1, 3, 4, 5_
+ - [x] 5. Add ambience (CSS ghosts + pumpkin flicker, WebAudio toggle)
+  - Synthesized audio only, no external assets
+  - _Requirements: 5_
+ - [x] 6. Verify in headless Chrome (screenshots desktop + mobile)
+  - Serve locally, screenshot, check for overflow / broken layout
+  - _Requirements: 5_
+ - [x] 7. Record demo video (<3 min) from the running app
+  - Screen-capture walkthrough, export mp4, note YouTube upload pending
+  - _Requirements: (submission)_
+ - [x] 8. Write README + Kiro-usage write-up + MIT LICENSE
+  - Honest record of how Kiro was used (CLI version, spec-driven flow,
+    login status); do not claim agent runs that did not happen
+  - _Requirements: (submission)_
+- [ ] 9. Publish: push to public GitHub repo, enable GitHub Pages
+  - Requires account auth — pending parent/user step
+  - _Requirements: (submission)_
+- [ ] 10. Submit to Devpost (Kiroween 2026, Costume Contest)
+  - Requires Devpost account + email verification — pending parent/user step
+  - _Requirements: (submission)_
