@@ -74,6 +74,11 @@
       li.appendChild(small);
       ul.appendChild(li);
     });
+    if (plan.pieces.length === 0) {
+      var empty = document.createElement("li");
+      empty.textContent = "No $0 DIY pieces for this style yet — try another vibe or a higher budget.";
+      ul.appendChild(empty);
+    }
     var ol = $("planSteps");
     ol.innerHTML = "";
     a.steps.forEach(function (s) {
@@ -88,6 +93,7 @@
     var tw = $("planTwist");
     if (plan.twist) { tw.hidden = false; tw.textContent = "😈 Cursed twist: " + plan.twist; }
     else tw.hidden = true;
+    $("savePngBtn").disabled = false;
     $("copyStatus").textContent = "";
     history.replaceState(null, "", G.encodeHash(plan));
     $("planCard").scrollIntoView({ behavior: "smooth", block: "nearest" });

@@ -323,7 +323,9 @@
           { item: "Lace or filigree half-mask", cost: 6, diy: false },
           { item: "Red-lined cape (or a red scarf as lining)", cost: 10, diy: false },
           { item: "Pale foundation + deep red lips", cost: 6, diy: false },
-          { item: "Silver cufflinks or a cameo brooch", cost: 4, diy: false }
+          { item: "Silver cufflinks or a cameo brooch", cost: 4, diy: false },
+          { item: "Dark formal wear you already own", cost: 0, diy: true },
+          { item: "Hair gel for a dramatic swept-back look", cost: 0, diy: true }
         ],
         steps: ["Keep the palette to black, white and one blood-red accent.",
           "Fit the mask so it sits high — mystery lives in the eyes.",
@@ -340,7 +342,9 @@
           { item: "Wide-brim hat with a silk ribbon", cost: 8, diy: false },
           { item: "Moon-phase necklace", cost: 5, diy: false },
           { item: "Dark purple lipstick + smoky eyes", cost: 6, diy: false },
-          { item: "Sheer shawl with star pins", cost: 5, diy: false }
+          { item: "Sheer shawl with star pins", cost: 5, diy: false },
+          { item: "Black dress or long skirt from your closet", cost: 0, diy: true },
+          { item: "Eyeliner you already own, layered smoky", cost: 0, diy: true }
         ],
         steps: ["Drape the shawl so it catches light when you move.",
           "Pin the stars along one shoulder, ascending.",
@@ -355,6 +359,7 @@
         pieces: [
           { item: "Earth-toned flowing dress or cloak", cost: 15, diy: false },
           { item: "Leaf crown (real leaves + wire)", cost: 0, diy: true },
+          { item: "Twigs and leaves gathered outside", cost: 0, diy: true },
           { item: "Pointed ears: latex or paper", cost: 3, diy: false },
           { item: "Gold leaf flakes for the face", cost: 5, diy: false },
           { item: "Moss-green eye shadow", cost: 5, diy: false }
@@ -374,7 +379,9 @@
           { item: "Feathered headpiece or hairpiece", cost: 8, diy: false },
           { item: "Black feather boa or capelet", cost: 7, diy: false },
           { item: "Iridescent eye shadow (blue-violet)", cost: 6, diy: false },
-          { item: "Long black gloves", cost: 5, diy: false }
+          { item: "Long black gloves", cost: 5, diy: false },
+          { item: "Black clothes layered from your closet", cost: 0, diy: true },
+          { item: "Mascara layered for a feathered lash look", cost: 0, diy: true }
         ],
         steps: ["Layer the feathers so they catch light at different angles.",
           "Sweep the shadow from lash to brow in a wing.",
@@ -391,7 +398,9 @@
           { item: "Black tailcoat or formal jacket", cost: 15, diy: false },
           { item: "White dress shirt + black bow tie", cost: 8, diy: false },
           { item: "Single red rose (real or silk)", cost: 3, diy: false },
-          { item: "White gloves", cost: 4, diy: false }
+          { item: "White gloves", cost: 4, diy: false },
+          { item: "White shirt and black trousers you own", cost: 0, diy: true },
+          { item: "Hair slicked back with gel you own", cost: 0, diy: true }
         ],
         steps: ["Fit the half-mask to cover one side completely.",
           "Press the shirt crisp; the bow tie must be perfect.",
@@ -408,7 +417,9 @@
           { item: "Wing cape: sheer fabric with painted stars", cost: 6, diy: true },
           { item: "Antennae headband (wire + beads)", cost: 3, diy: true },
           { item: "Star stickers / body glitter", cost: 4, diy: false },
-          { item: "Silver eye shadow + dark liner", cost: 5, diy: false }
+          { item: "Silver eye shadow + dark liner", cost: 5, diy: false },
+          { item: "Dark bedsheet as a wing cape", cost: 0, diy: true },
+          { item: "Foil stars cut from kitchen foil", cost: 0, diy: true }
         ],
         steps: ["Paint tiny stars and a crescent moon on the wing cape.",
           "Curl the antennae wires and bead the tips.",
